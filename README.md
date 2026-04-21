@@ -4,9 +4,9 @@
 
 | Campo | Info |
 |-------|------|
-| **Nome** | [Seu Nome] |
-| **Instituição** | [Sua Instituição] |
-| **Período** | [Seu Período] |
+| **Nome** | Guilherme Espicoz Almeida |
+| **Instituição** | Uniube |
+| **Período** | Matutino |
 
 Aplicação web com sistema de login desenvolvida com Node.js, Express e JavaScript puro.
 
